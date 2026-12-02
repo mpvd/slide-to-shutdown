@@ -33,7 +33,7 @@ def run_all():
     for name in SCENARIOS:
         for attempt in (1, 2):
             run = subprocess.run([sys.executable, os.path.abspath(__file__), name],
-                                 capture_output=True, text=True, timeout=60)
+                                 capture_output=True, text=True, timeout=60, check=False)
             output = (run.stdout + run.stderr).strip()
             if run.returncode == DISTURBED and attempt == 1:
                 print(f"{name}: disturbed by real input, repeating")
@@ -397,7 +397,7 @@ def run_one(name, picture_target):
     def step(index):
         try:
             plan[index][1]()
-        except Exception as error:  # an unhandled exception would abort the whole process
+        except Exception as error:  # noqa: BLE001 (an unhandled exception would abort the whole process)
             check(False, f"step {index + 1} raised {error!r}")
             app.quit()
             return

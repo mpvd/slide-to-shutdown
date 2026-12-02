@@ -29,7 +29,7 @@ class TranslationFilesTest(unittest.TestCase):
 
 
 class SelectionTest(unittest.TestCase):
-    CODES = ["de", "en", "pt", "zh_CN"]
+    CODES = ("de", "en", "pt", "zh_CN")
 
     def test_system_language_lists(self):
         cases = {

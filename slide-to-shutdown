@@ -8,6 +8,6 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.realpath(__file__)))
 
-from slide_to_shutdown.app import main  # noqa: E402
+from slide_to_shutdown.app import main
 
 sys.exit(main())

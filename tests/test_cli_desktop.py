@@ -46,7 +46,8 @@ class DesktopFileTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "slide-to-shutdown.desktop"
             path.write_text(desktop.render("/with space/slide-to-shutdown"), encoding="utf-8")
-            result = subprocess.run(["desktop-file-validate", str(path)], capture_output=True, text=True)
+            result = subprocess.run(["desktop-file-validate", str(path)],
+                                    capture_output=True, text=True, check=False)
             self.assertEqual((result.returncode, result.stdout.strip()), (0, ""))
 
 
