@@ -23,8 +23,8 @@ sys.path.insert(0, os.environ.get("SLIDE_TO_SHUTDOWN_PATH") or str(Path(__file__
 
 SCENARIOS = ["panel", "enter", "esc", "short", "long", "click-outside", "click-panel", "autorepeat", "cover",
              "spring", "drop", "edge", "just-short", "just-enough", "up", "up-short", "near", "near-up", "tiny",
-             "second-screen"]
-EXPECT_SHUTDOWN = {"enter", "long", "cover", "just-enough"}
+             "double-click", "double-click-early", "double-click-after-drag", "double-click-drag", "second-screen"]
+EXPECT_SHUTDOWN = {"enter", "long", "cover", "just-enough", "double-click"}
 DISTURBED = 3  # exit status: failed while real input reached the panel
 
 
@@ -80,7 +80,9 @@ def run_one(name, picture_target):
 
     record = {"shutdowns": 0, "closed_at": None}
     # test mode AND a power object that refuses: two independent locks
-    backend = Backend(config.Settings(), i18n.load("en"), QUrl.fromLocalFile(wallpaper).toString(),
+    # "double-click-early" keeps Enter and double click blocked long after the drop
+    settings = config.Settings(enter_delay_ms=5000) if name == "double-click-early" else config.Settings()
+    backend = Backend(settings, i18n.load("en"), QUrl.fromLocalFile(wallpaper).toString(),
                       True, NoPower(), lambda title, text: None)
     backend.shutdownAccepted.connect(lambda: record.update(shutdowns=record["shutdowns"] + 1))
     app.aboutToQuit.connect(lambda: record.update(closed_at=time.monotonic()))
@@ -136,6 +138,15 @@ def run_one(name, picture_target):
         move(start + distance / 2)
         move(start + distance)
         release(start + distance)
+
+    def click(my):
+        press(my)
+        release(my)
+
+    def second_press(my):
+        # what Qt delivers for the second press of a double click
+        press(my)
+        mouse(QEvent.Type.MouseButtonDblClick, x, my, left, left)
 
     def key(code, text, repeat=False):
         for kind in (QEvent.Type.KeyPress, QEvent.Type.KeyRelease):
@@ -358,6 +369,32 @@ def run_one(name, picture_target):
             check(second >= 0.05 * distance, f"second swing {second:.0f} px (at least {0.05 * distance:.0f})")
             at_rest()
         plan = [(900, pull), (3300, evaluate), (3350, esc)]
+    elif name in ("double-click", "double-click-early"):
+        def double():
+            click(height * 0.25)
+            second_press(height * 0.25)
+            release(height * 0.25)
+        plan = [(900, double)]
+        if name == "double-click-early":
+            plan += [(1500, lambda: nothing_happened("a double click during the initial delay")), (1600, esc)]
+    elif name in ("double-click-after-drag", "double-click-drag"):
+        start = height * 0.25
+        distance = height / 12
+        if name == "double-click-after-drag":
+            def act():  # a drag, then quickly pressing again: not a double click
+                drag(start, distance)
+                second_press(start)
+                release(start)
+        else:
+            def act():  # a click, then pressing again in order to drag: not a double click either
+                click(start)
+                second_press(start)
+                move(start + distance)
+                release(start + distance)
+        plan = [(900, act),
+                (2800, at_rest),
+                (2850, lambda: nothing_happened("a double click mixed with a drag")),
+                (2900, esc)]
     elif name == "click-outside":
         plan = [(900, lambda: (press(height * 0.8), release(height * 0.8)))]
     elif name == "click-panel":

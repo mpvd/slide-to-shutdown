@@ -5,8 +5,8 @@ A "slide down to shut down" panel for **KDE Plasma 6 on Wayland**, inspired by W
 ![The panel covers the upper half of the screen](docs/screenshot.png)
 
 One click on the task bar icon drops a blind with your lock screen picture over the upper half of the screen.
-It swings in like a spring. Pull it down (or press <kbd>Enter</kbd>) to shut down; push it up (or press
-<kbd>Esc</kbd>) to cancel. The rest of the desktop stays visible, slightly dimmed.
+It swings in like a spring. Pull it down (or press <kbd>Enter</kbd>, or double-click it) to shut down; push it up
+(or press <kbd>Esc</kbd>) to cancel. The rest of the desktop stays visible, slightly dimmed.
 
 ## Requirements
 
@@ -42,13 +42,15 @@ To remove it, run `./uninstall.sh`.
 |---|---|
 | Drag the blind down until its lower edge is below 85 % of the screen height, release | it drops completely and the computer shuts down |
 | <kbd>Enter</kbd> (also on the number pad) | same as dragging down |
+| Double-click the blind (left button, or double-tap on a touch screen) | same as dragging down |
 | Drag the blind up until its lower edge is above 15 % of the screen height, release | cancel |
 | <kbd>Esc</kbd>, or click next to the panel (desktop, task bar, other screens) | cancel |
-| Release anywhere in between, or just click the blind | it springs back |
+| Release anywhere in between, or click the blind once | it springs back |
 
 - Shutting down means a regular KDE logout followed by power off, **without a countdown or confirmation**.
-- <kbd>Enter</kbd> is ignored for half a second after the panel appears and never counts as key repeat, so the
-  <kbd>Enter</kbd> you start the program with does not shut down right away.
+- <kbd>Enter</kbd> and double-click are ignored for half a second after the panel appears, and <kbd>Enter</kbd>
+  never counts as key repeat, so the key or click you start the program with does not shut down right away.
+- A double-click only counts if neither of its two clicks was a drag.
 - Only one instance runs at a time. A forgotten panel closes itself after 60 seconds.
 
 ### Command line
@@ -90,7 +92,7 @@ Optional. Copy [`data/config.example.ini`](data/config.example.ini) to
 | `shutdown_threshold` | `0.85` | how far down the lower edge has to be to shut down |
 | `cancel_threshold` | `0.15` | how far up it has to be to cancel |
 | `idle_timeout` | `60` | seconds until a forgotten panel closes |
-| `enter_delay_ms` | `500` | how long <kbd>Enter</kbd> is ignored at the start |
+| `enter_delay_ms` | `500` | how long <kbd>Enter</kbd> and double-click are ignored at the start |
 | `spring_damping` | `0.36` | smaller values bounce more |
 | `shutdown_command` | empty | own command instead of the KDE shutdown, e.g. `systemctl poweroff` |
 

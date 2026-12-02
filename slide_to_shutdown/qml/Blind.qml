@@ -3,7 +3,7 @@
 //
 // The blind: a screen-high picture hanging from the lower edge of a half-screen panel. At rest its
 // upper half sticks out above the screen, so the desktop never shows above it while it is dragged.
-//   drag down far enough, or Enter                         -> shut down
+//   drag down far enough, Enter, or double click the blind -> shut down
 //   drag up far enough, Esc, or click next to the panel    -> cancel
 //   let go anywhere in between                             -> it springs back
 import QtQuick
@@ -20,7 +20,7 @@ Item {
     property bool firstFrameShown: false  // the window has presented a first frame
     readonly property bool imageReady: wallpaperImage.status !== Image.Loading  // loaded, or there is none
     property bool finished: false         // shutting down or cancelling is already under way
-    property bool armed: false            // Enter only counts a moment after the panel appeared
+    property bool armed: false            // Enter and double click only count a moment after the panel appeared
 
     // Gesture thresholds: where the lower edge of the picture has to be on release,
     // as a fraction of the screen height (rest position = 0.5). Offsets are relative to the rest position.
@@ -198,19 +198,32 @@ Item {
                 anchors.fill: parent
                 property real startY: 0
                 property real startOffset: 0
+                property bool dragged: false           // the current press has turned into a drag
+                property bool previousWasClick: false  // the press before it was a plain click
+                property bool secondClick: false       // the current press completes a double click
                 onPressed: (mouse) => {
                     if (scene.finished) return
                     idleTimer.restart()
                     scene.stopSpring()
                     startY = mapToItem(scene, mouse.x, mouse.y).y
                     startOffset = panel.offset
+                    dragged = false
+                    secondClick = false
                 }
+                onDoubleClicked: secondClick = previousWasClick
                 onPositionChanged: (mouse) => {
                     if (!pressed || scene.finished) return
-                    var moved = mapToItem(scene, mouse.x, mouse.y).y - startY
-                    panel.offset = Math.min(scene.maxOffset, Math.max(scene.minOffset, startOffset + moved))
+                    var distance = mapToItem(scene, mouse.x, mouse.y).y - startY
+                    if (Math.abs(distance) > Qt.styleHints.startDragDistance) dragged = true
+                    panel.offset = Math.min(scene.maxOffset, Math.max(scene.minOffset, startOffset + distance))
                 }
-                onReleased: scene.release()
+                // A double click shuts down like Enter. It is judged on release, so that pressing again quickly
+                // in order to drag the blind never counts.
+                onReleased: {
+                    previousWasClick = !dragged
+                    if (secondClick && !dragged && scene.armed) scene.accept()
+                    else scene.release()
+                }
                 onCanceled: if (!scene.finished && Math.abs(panel.offset) > 0.5) scene.startSpring(panel.offset)
             }
         }

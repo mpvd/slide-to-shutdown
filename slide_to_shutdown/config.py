@@ -20,7 +20,7 @@ class Settings:
     shutdown_threshold: float = 0.85   # lower edge of the picture, as a fraction of the screen height
     cancel_threshold: float = 0.15
     idle_timeout: int = 60             # seconds until a forgotten panel closes itself
-    enter_delay_ms: int = 500          # Enter is ignored this long after the panel appeared
+    enter_delay_ms: int = 500          # Enter and double click are ignored this long after the panel appeared
     spring_damping: float = 0.36       # smaller = bounces more
     shutdown_command: tuple = ()       # empty = regular KDE Plasma shutdown
 

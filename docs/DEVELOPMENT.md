@@ -24,6 +24,10 @@
 - The drop from the top may only start once the window has its size, has presented a frame and the picture is
   loaded. Otherwise the animation runs invisibly. A timer starts it after 0.9 s in any case.
 
+- `MouseArea.doubleClicked` fires on the second **press**. Shutting down there would also hit someone who clicks
+  and then quickly presses again to drag, so the double click is only judged on release, and only if neither
+  press turned into a drag.
+
 ## The spring
 
 Both the drop and snapping back follow `value()` in `Spring.js`. The first overshoot is
