@@ -1,0 +1,15 @@
+{
+  "_name": "Čeština (Beta)",
+  "drag_hint": "Přetažením dolů vypnete počítač",
+  "key_hint": "Enter = Vypnout   ·   Esc = Zrušit",
+  "test_badge": "TESTOVACÍ REŽIM – počítač se nevypne",
+  "test_notification_title": "Slide to Shutdown (test)",
+  "test_notification_text": "Nyní by se počítač vypnul.",
+  "error_shutdown_title": "Vypnutí se nezdařilo",
+  "error_wayland": "Tento program funguje pouze v relaci Wayland.",
+  "error_unsupported_desktop": "Toto pracovní prostředí není podporováno (chybí layer shell).",
+  "error_interface": "Rozhraní se nepodařilo načíst (viz výstup v terminálu).",
+  "desktop_generic_name": "Vypnout",
+  "desktop_comment": "Počítač vypnete přetažením dolů nebo klávesou Enter, Esc akci zruší",
+  "desktop_test_action": "Testovací režim (nevypne počítač)"
+}

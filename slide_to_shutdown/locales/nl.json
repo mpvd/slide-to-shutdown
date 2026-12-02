@@ -1,0 +1,15 @@
+{
+  "_name": "Nederlands (Beta)",
+  "drag_hint": "Schuif omlaag om de computer af te sluiten",
+  "key_hint": "Enter = Afsluiten   ·   Esc = Annuleren",
+  "test_badge": "TESTMODUS – de computer wordt niet afgesloten",
+  "test_notification_title": "Slide to Shutdown (test)",
+  "test_notification_text": "De computer zou nu worden afgesloten.",
+  "error_shutdown_title": "Afsluiten mislukt",
+  "error_wayland": "Dit programma werkt alleen in een Wayland-sessie.",
+  "error_unsupported_desktop": "Deze desktopomgeving wordt niet ondersteund (layer shell ontbreekt).",
+  "error_interface": "De interface kon niet worden geladen (zie de terminaluitvoer).",
+  "desktop_generic_name": "Afsluiten",
+  "desktop_comment": "Schuif omlaag of druk op Enter om af te sluiten, Esc annuleert",
+  "desktop_test_action": "Testmodus (sluit niet af)"
+}

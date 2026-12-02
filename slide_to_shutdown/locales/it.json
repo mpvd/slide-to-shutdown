@@ -1,0 +1,15 @@
+{
+  "_name": "Italiano",
+  "drag_hint": "Scorri verso il basso per arrestare il computer",
+  "key_hint": "Invio = Arresta   ·   Esc = Annulla",
+  "test_badge": "MODALITÀ DI PROVA – il computer non verrà arrestato",
+  "test_notification_title": "Slide to Shutdown (prova)",
+  "test_notification_text": "Ora il computer verrebbe arrestato.",
+  "error_shutdown_title": "Arresto non riuscito",
+  "error_wayland": "Questo programma funziona solo in una sessione Wayland.",
+  "error_unsupported_desktop": "Questo ambiente desktop non è supportato (manca layer shell).",
+  "error_interface": "Impossibile caricare l’interfaccia (vedi l’output del terminale).",
+  "desktop_generic_name": "Arresta",
+  "desktop_comment": "Scorri verso il basso o premi Invio per arrestare, Esc annulla",
+  "desktop_test_action": "Modalità di prova (non arresta)"
+}

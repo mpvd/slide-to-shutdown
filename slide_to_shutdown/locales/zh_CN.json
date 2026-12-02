@@ -1,0 +1,15 @@
+{
+  "_name": "简体中文 (Beta)",
+  "drag_hint": "向下滑动以关闭电脑",
+  "key_hint": "Enter = 关机   ·   Esc = 取消",
+  "test_badge": "测试模式 – 电脑不会关机",
+  "test_notification_title": "Slide to Shutdown（测试）",
+  "test_notification_text": "现在电脑本应关机。",
+  "error_shutdown_title": "关机失败",
+  "error_wayland": "此程序只能在 Wayland 会话中运行。",
+  "error_unsupported_desktop": "不支持此桌面环境（缺少 layer shell）。",
+  "error_interface": "无法加载界面（请查看终端输出）。",
+  "desktop_generic_name": "关机",
+  "desktop_comment": "向下滑动或按 Enter 键关机，按 Esc 键取消",
+  "desktop_test_action": "测试模式（不会关机）"
+}

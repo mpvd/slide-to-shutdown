@@ -1,0 +1,15 @@
+{
+  "_name": "हिन्दी (Beta)",
+  "drag_hint": "कंप्यूटर बंद करने के लिए नीचे की ओर खींचें",
+  "key_hint": "Enter = बंद करें   ·   Esc = रद्द करें",
+  "test_badge": "परीक्षण मोड – कंप्यूटर बंद नहीं होगा",
+  "test_notification_title": "Slide to Shutdown (परीक्षण)",
+  "test_notification_text": "अब कंप्यूटर बंद हो जाता।",
+  "error_shutdown_title": "बंद करना विफल रहा",
+  "error_wayland": "यह प्रोग्राम केवल Wayland सत्र में चलता है।",
+  "error_unsupported_desktop": "यह डेस्कटॉप वातावरण समर्थित नहीं है (layer shell मौजूद नहीं है)।",
+  "error_interface": "इंटरफ़ेस लोड नहीं हो सका (टर्मिनल आउटपुट देखें)।",
+  "desktop_generic_name": "बंद करें",
+  "desktop_comment": "बंद करने के लिए नीचे खींचें या Enter दबाएँ, Esc से रद्द करें",
+  "desktop_test_action": "परीक्षण मोड (बंद नहीं करता)"
+}

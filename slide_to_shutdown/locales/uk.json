@@ -1,0 +1,15 @@
+{
+  "_name": "Українська (Beta)",
+  "drag_hint": "Потягніть униз, щоб вимкнути комп’ютер",
+  "key_hint": "Enter = Вимкнути   ·   Esc = Скасувати",
+  "test_badge": "ТЕСТОВИЙ РЕЖИМ – комп’ютер не буде вимкнено",
+  "test_notification_title": "Slide to Shutdown (тест)",
+  "test_notification_text": "Зараз комп’ютер вимкнувся б.",
+  "error_shutdown_title": "Не вдалося вимкнути комп’ютер",
+  "error_wayland": "Ця програма працює лише в сеансі Wayland.",
+  "error_unsupported_desktop": "Це графічне середовище не підтримується (немає layer shell).",
+  "error_interface": "Не вдалося завантажити інтерфейс (дивіться вивід термінала).",
+  "desktop_generic_name": "Вимкнення",
+  "desktop_comment": "Потягніть униз або натисніть Enter, щоб вимкнути; Esc — скасувати",
+  "desktop_test_action": "Тестовий режим (без вимкнення)"
+}

@@ -1,0 +1,15 @@
+{
+  "_name": "Русский",
+  "drag_hint": "Потяните вниз, чтобы выключить компьютер",
+  "key_hint": "Enter = Выключить   ·   Esc = Отмена",
+  "test_badge": "ТЕСТОВЫЙ РЕЖИМ – компьютер не будет выключен",
+  "test_notification_title": "Slide to Shutdown (тест)",
+  "test_notification_text": "В обычном режиме компьютер сейчас бы выключился.",
+  "error_shutdown_title": "Не удалось выключить компьютер",
+  "error_wayland": "Эта программа работает только в сеансе Wayland.",
+  "error_unsupported_desktop": "Эта графическая среда не поддерживается (нет layer shell).",
+  "error_interface": "Не удалось загрузить интерфейс (подробности в терминале).",
+  "desktop_generic_name": "Выключение компьютера",
+  "desktop_comment": "Потяните вниз или нажмите Enter, чтобы выключить компьютер; Esc — отмена",
+  "desktop_test_action": "Тестовый режим (без выключения)"
+}

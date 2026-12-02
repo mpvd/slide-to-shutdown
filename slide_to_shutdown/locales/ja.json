@@ -1,0 +1,15 @@
+{
+  "_name": "日本語 (Beta)",
+  "drag_hint": "下にスライドしてシャットダウン",
+  "key_hint": "Enter = シャットダウン   ·   Esc = キャンセル",
+  "test_badge": "テストモード – シャットダウンは実行されません",
+  "test_notification_title": "Slide to Shutdown（テスト）",
+  "test_notification_text": "本来はここでシャットダウンします。",
+  "error_shutdown_title": "シャットダウンに失敗しました",
+  "error_wayland": "このプログラムは Wayland セッションでのみ動作します。",
+  "error_unsupported_desktop": "このデスクトップ環境には対応していません（layer shell がありません）。",
+  "error_interface": "画面を読み込めませんでした（ターミナルの出力を確認してください）。",
+  "desktop_generic_name": "シャットダウン",
+  "desktop_comment": "下にスライドするか Enter キーでシャットダウン、Esc キーでキャンセル",
+  "desktop_test_action": "テストモード（シャットダウンしません）"
+}

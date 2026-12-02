@@ -1,0 +1,15 @@
+{
+  "_name": "Español (Beta)",
+  "drag_hint": "Desliza hacia abajo para apagar el equipo",
+  "key_hint": "Intro = Apagar   ·   Esc = Cancelar",
+  "test_badge": "MODO DE PRUEBA: el equipo no se apagará",
+  "test_notification_title": "Slide to Shutdown (prueba)",
+  "test_notification_text": "El equipo se apagaría ahora.",
+  "error_shutdown_title": "No se pudo apagar el equipo",
+  "error_wayland": "Este programa solo funciona en una sesión Wayland.",
+  "error_unsupported_desktop": "Este entorno de escritorio no es compatible (falta layer shell).",
+  "error_interface": "No se pudo cargar la interfaz (consulta la salida del terminal).",
+  "desktop_generic_name": "Apagar",
+  "desktop_comment": "Desliza hacia abajo o pulsa Intro para apagar; Esc cancela",
+  "desktop_test_action": "Modo de prueba (no apaga)"
+}

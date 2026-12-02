@@ -1,0 +1,15 @@
+{
+  "_name": "Polski",
+  "drag_hint": "Przeciągnij w dół, aby wyłączyć komputer",
+  "key_hint": "Enter = Wyłącz   ·   Esc = Anuluj",
+  "test_badge": "TRYB TESTOWY – komputer nie zostanie wyłączony",
+  "test_notification_title": "Slide to Shutdown (test)",
+  "test_notification_text": "Teraz komputer zostałby wyłączony.",
+  "error_shutdown_title": "Nie udało się wyłączyć komputera",
+  "error_wayland": "Ten program działa tylko w sesji Wayland.",
+  "error_unsupported_desktop": "To środowisko graficzne nie jest obsługiwane (brak layer shell).",
+  "error_interface": "Nie udało się wczytać interfejsu (szczegóły w terminalu).",
+  "desktop_generic_name": "Wyłącz komputer",
+  "desktop_comment": "Przeciągnij w dół lub naciśnij Enter, aby wyłączyć komputer; Esc anuluje",
+  "desktop_test_action": "Tryb testowy (nie wyłącza komputera)"
+}

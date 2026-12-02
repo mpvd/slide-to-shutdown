@@ -1,0 +1,15 @@
+{
+  "_name": "Português (Beta)",
+  "drag_hint": "Deslize para baixo para desligar o computador",
+  "key_hint": "Enter = Desligar   ·   Esc = Cancelar",
+  "test_badge": "MODO DE TESTE – o computador não será desligado",
+  "test_notification_title": "Slide to Shutdown (teste)",
+  "test_notification_text": "O computador seria desligado agora.",
+  "error_shutdown_title": "Falha ao desligar",
+  "error_wayland": "Este programa funciona apenas em uma sessão Wayland.",
+  "error_unsupported_desktop": "Este ambiente de área de trabalho não é compatível (falta o layer shell).",
+  "error_interface": "Não foi possível carregar a interface (veja a saída do terminal).",
+  "desktop_generic_name": "Desligar",
+  "desktop_comment": "Deslize para baixo ou pressione Enter para desligar; Esc cancela",
+  "desktop_test_action": "Modo de teste (não desliga)"
+}

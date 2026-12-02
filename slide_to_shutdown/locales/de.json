@@ -1,0 +1,15 @@
+{
+  "_name": "Deutsch",
+  "drag_hint": "Zum Herunterfahren nach unten ziehen",
+  "key_hint": "Enter = Herunterfahren   ·   Esc = Abbrechen",
+  "test_badge": "TESTMODUS – es wird nicht heruntergefahren",
+  "test_notification_title": "Slide to Shutdown (Test)",
+  "test_notification_text": "Jetzt würde der Rechner herunterfahren.",
+  "error_shutdown_title": "Herunterfahren fehlgeschlagen",
+  "error_wayland": "Das Programm läuft nur in einer Wayland-Sitzung.",
+  "error_unsupported_desktop": "Diese Arbeitsumgebung wird nicht unterstützt (Layer-Shell fehlt).",
+  "error_interface": "Die Oberfläche konnte nicht geladen werden (siehe Ausgabe im Terminal).",
+  "desktop_generic_name": "Herunterfahren",
+  "desktop_comment": "Zum Herunterfahren nach unten ziehen oder Enter drücken, Esc bricht ab",
+  "desktop_test_action": "Testmodus (fährt nicht herunter)"
+}

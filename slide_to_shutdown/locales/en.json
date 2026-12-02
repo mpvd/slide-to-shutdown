@@ -1,0 +1,15 @@
+{
+  "_name": "English",
+  "drag_hint": "Slide down to shut down",
+  "key_hint": "Enter = Shut down   ·   Esc = Cancel",
+  "test_badge": "TEST MODE – the computer will not shut down",
+  "test_notification_title": "Slide to Shutdown (test)",
+  "test_notification_text": "The computer would shut down now.",
+  "error_shutdown_title": "Shutdown failed",
+  "error_wayland": "This program only works in a Wayland session.",
+  "error_unsupported_desktop": "This desktop is not supported (layer shell is missing).",
+  "error_interface": "The user interface could not be loaded (see the terminal output).",
+  "desktop_generic_name": "Shut down",
+  "desktop_comment": "Slide down or press Enter to shut down, Esc cancels",
+  "desktop_test_action": "Test mode (does not shut down)"
+}

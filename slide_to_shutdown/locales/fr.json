@@ -1,0 +1,15 @@
+{
+  "_name": "Français",
+  "drag_hint": "Faites glisser vers le bas pour éteindre l’ordinateur",
+  "key_hint": "Entrée = Éteindre   ·   Échap = Annuler",
+  "test_badge": "MODE TEST – l’ordinateur ne sera pas éteint",
+  "test_notification_title": "Slide to Shutdown (test)",
+  "test_notification_text": "L’ordinateur s’éteindrait maintenant.",
+  "error_shutdown_title": "Échec de l’arrêt",
+  "error_wayland": "Ce programme ne fonctionne que dans une session Wayland.",
+  "error_unsupported_desktop": "Cet environnement de bureau n’est pas pris en charge (layer shell manquant).",
+  "error_interface": "Impossible de charger l’interface (voir la sortie du terminal).",
+  "desktop_generic_name": "Éteindre",
+  "desktop_comment": "Faites glisser vers le bas ou appuyez sur Entrée pour éteindre ; Échap annule",
+  "desktop_test_action": "Mode test (n’éteint pas)"
+}

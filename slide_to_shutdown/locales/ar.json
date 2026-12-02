@@ -1,0 +1,15 @@
+{
+  "_name": "العربية (Beta)",
+  "drag_hint": "اسحب لأسفل لإيقاف تشغيل الحاسوب",
+  "key_hint": "Enter = إيقاف التشغيل   ·   Esc = إلغاء",
+  "test_badge": "وضع الاختبار – لن يتم إيقاف تشغيل الحاسوب",
+  "test_notification_title": "Slide to Shutdown (اختبار)",
+  "test_notification_text": "كان سيتم الآن إيقاف تشغيل الحاسوب.",
+  "error_shutdown_title": "فشل إيقاف التشغيل",
+  "error_wayland": "يعمل هذا البرنامج في جلسة Wayland فقط.",
+  "error_unsupported_desktop": "بيئة سطح المكتب هذه غير مدعومة (layer shell غير متوفر).",
+  "error_interface": "تعذر تحميل الواجهة (راجع مخرجات الطرفية).",
+  "desktop_generic_name": "إيقاف التشغيل",
+  "desktop_comment": "اسحب لأسفل أو اضغط Enter لإيقاف التشغيل، وEsc للإلغاء",
+  "desktop_test_action": "وضع الاختبار (لا يوقف التشغيل)"
+}

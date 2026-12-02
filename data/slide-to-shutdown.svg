@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Slide to Shutdown icon. Coloured on purpose: Plasma only highlights coloured icons on hover.
+     SPDX-FileCopyrightText: 2026 mpvd
+     SPDX-License-Identifier: GPL-3.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0605d"/>
+      <stop offset="1" stop-color="#b3261e"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="28" ry="28" fill="url(#background)"/>
+  <rect x="8" y="8" width="112" height="56" rx="28" ry="28" fill="#ffffff" opacity="0.08"/>
+  <g fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round">
+    <path d="M83.3 45 A30 30 0 1 1 44.7 45"/>
+    <path d="M64 33 V66"/>
+  </g>
+</svg>

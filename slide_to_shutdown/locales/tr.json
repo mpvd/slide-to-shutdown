@@ -1,0 +1,15 @@
+{
+  "_name": "Türkçe (Beta)",
+  "drag_hint": "Bilgisayarı kapatmak için aşağı kaydırın",
+  "key_hint": "Enter = Kapat   ·   Esc = İptal",
+  "test_badge": "TEST MODU – bilgisayar kapatılmayacak",
+  "test_notification_title": "Slide to Shutdown (test)",
+  "test_notification_text": "Bilgisayar şimdi kapanacaktı.",
+  "error_shutdown_title": "Kapatma başarısız oldu",
+  "error_wayland": "Bu program yalnızca bir Wayland oturumunda çalışır.",
+  "error_unsupported_desktop": "Bu masaüstü ortamı desteklenmiyor (layer shell eksik).",
+  "error_interface": "Arayüz yüklenemedi (terminal çıktısına bakın).",
+  "desktop_generic_name": "Kapat",
+  "desktop_comment": "Kapatmak için aşağı kaydırın veya Enter tuşuna basın; Esc iptal eder",
+  "desktop_test_action": "Test modu (kapatmaz)"
+}
